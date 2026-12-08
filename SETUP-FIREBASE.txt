@@ -1,0 +1,33 @@
+ONE-TIME FIREBASE SETUP  (project: idm-clone-1210d)  - about 3 minutes
+=====================================================================
+Both apps talk to Firebase directly over HTTPS (no SDK to install). Do this once:
+
+1. Open https://console.firebase.google.com  ->  project "idm-clone-1210d".
+
+2. Authentication  ->  Get started  ->  Sign-in method  ->  Email/Password  ->  Enable  ->  Save.
+
+3. Firestore Database  ->  Create database  (any location, "production mode").
+
+4. Firestore Database  ->  Rules tab  ->  replace everything with the contents of firestore.rules
+   (included next to this file)  ->  Publish.
+   !! Do not skip this. Your Firebase key is public by design; the RULES are what keep other people out.
+   These rules let a signed-in account touch only its own data.
+
+5. (Only if you ever restricted the API key in Google Cloud > Credentials) allow "Identity Toolkit API"
+   and "Cloud Firestore API", and do not limit it to Android apps / websites, or the PC app is refused.
+
+THEN, on each device use the SAME email + password:
+  PC     : app window -> "History / Sync" -> "Sync account..." -> Create account (first time) / Sign in.
+  Phone  : Link Router app -> "Sync with desktop" -> Create account (or Sign in if you already made it on the PC).
+
+What is synced
+  - Video history (done / failed / cancelled), from both devices, in both apps.
+  - The failed list: a video that failed on the PC shows up on the phone (and the other way round) with Retry.
+    Retry on a device downloads it THERE. When it succeeds, the failure disappears everywhere.
+  - Folder names: "+ New folder" made on the PC appears on the phone's folder list, and the phone's folder
+    names appear in the PC's folder list. (Names only - the files themselves are not uploaded.)
+  - Timing: changes are pushed right away and pulled about every 15-20 seconds while an app is running.
+  - Removing a failed item on one device removes it on the other.
+
+Privacy: only link, title, result, error text, device name and folder names are stored - never video files,
+cookies or passwords. The PC keeps a sign-in token in %USERPROFILE%\.idm_clone\state.json.

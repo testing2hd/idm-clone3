@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The name of the app. The desktop app and the browser extension use the same name. -->
+    <string name="app_name">IDM Clone</string>
+    <string name="grab_name">Download video</string>
+    <string name="a11y_desc">Shows a download button over YouTube, TikTok, Instagram and Facebook. When you tap it, it presses Share and Copy link for you, then downloads the video. It only looks at the screen after you tap the button.</string>
+</resources>

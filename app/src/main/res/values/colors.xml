@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_bg">#12101F</color>
+    <!-- the "Download video" sidebar entry keeps its original teal icon -->
+    <color name="ic_grab_bg">#0E8F84</color>
+</resources>

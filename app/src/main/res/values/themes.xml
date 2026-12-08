@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Main window. Colours are painted in code (Ui.init), the theme only gives sensible defaults. -->
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:colorAccent">#14A8A6</item>
+    </style>
+    <style name="AppThemeLight" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:colorAccent">#0EA5A4</item>
+    </style>
+
+    <!-- Dialogs (pickers, folder editor, sign in) -->
+    <style name="Dlg" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/dialog_bg</item>
+        <item name="android:colorBackground">#202637</item>
+        <item name="android:colorAccent">#14A8A6</item>
+        <item name="android:textColorPrimary">#E8ECF6</item>
+        <item name="android:textColorSecondary">#98A2BD</item>
+        <item name="android:textColorAlertDialogListItem">#E8ECF6</item>
+    </style>
+    <style name="DlgLight" parent="android:Theme.Material.Light.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/dialog_bg_light</item>
+        <item name="android:colorBackground">#FFFFFF</item>
+        <item name="android:colorAccent">#4F6BED</item>
+        <item name="android:textColorPrimary">#1C2333</item>
+        <item name="android:textColorSecondary">#6B7488</item>
+        <item name="android:textColorAlertDialogListItem">#1C2333</item>
+    </style>
+
+    <!-- NewFolderActivity: a small floating card over whatever app is behind it -->
+    <style name="DialogActivity" parent="android:Theme.Material.Dialog">
+        <item name="android:windowBackground">@drawable/dialog_bg</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:colorBackground">#202637</item>
+        <item name="android:colorAccent">#14A8A6</item>
+        <item name="android:textColorPrimary">#E8ECF6</item>
+        <item name="android:textColorSecondary">#98A2BD</item>
+    </style>
+    <style name="DialogActivityLight" parent="android:Theme.Material.Light.Dialog">
+        <item name="android:windowBackground">@drawable/dialog_bg_light</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:colorBackground">#FFFFFF</item>
+        <item name="android:colorAccent">#4F6BED</item>
+        <item name="android:textColorPrimary">#1C2333</item>
+        <item name="android:textColorSecondary">#6B7488</item>
+    </style>
+</resources>
